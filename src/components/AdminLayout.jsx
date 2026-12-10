@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 import useTheme from '../hooks/useTheme';
 import ModeToggle from './ModeToggle';
 import { Outlet, useNavigate, useLocation } from 'react-router-dom';
-import { LayoutDashboard, Users, ShieldCheck, Package, Upload, LogOut, Bell, Search } from 'lucide-react';
+import { LayoutDashboard, Users, ShieldCheck, Package, Upload, LogOut,UserRound,HandCoins} from 'lucide-react';
 
 const NAV_ITEMS = [
   { key: 'dashboard',      label: 'Dashboard', icon: LayoutDashboard, path: 'dashboard' },
@@ -12,6 +12,7 @@ const NAV_ITEMS = [
   { key: 'falcon ids',          label: 'Falcon Ids',     icon: ShieldCheck,         path: 'falcon_ids'     },
   { key: 'uploaders',      label: 'Uploaders', icon: Upload,          path: 'bulk-uploaders' },
   { key: 'employees',      label: 'Employees', icon: Users,          path: 'employees' },
+  { key: 'profile',      label: 'Profile', icon: HandCoins,          path: 'employee-loan-profile' },
 ];
 
 const AdminLayout = () => {
@@ -29,6 +30,7 @@ const AdminLayout = () => {
     if (p.includes('falcon_ids'))         return 'falcon ids'; // change the key issue
     if (p.includes('employees'))         return 'employees';
     if (p.includes('bulk-uploaders')) return 'uploaders';
+    if (p.includes('employee-loan-profile')) return 'profile';
     return 'dashboard';
   })();
 
