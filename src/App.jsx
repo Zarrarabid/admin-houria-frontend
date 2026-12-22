@@ -13,6 +13,7 @@ import Employee from './pages/Employee';
 import Merchandise from './pages/Merchandise';
 import LoanListing from './pages/LoanListing';
 import HistoryPage from './components/loans/HistoryPage';
+import Expenses from './pages/Expenses';
 
 // Create authentication check component
 const RequireAuth = ({ children, isAuthenticated, isLoading }) => {
@@ -97,6 +98,7 @@ function App() {
             <Route path="/bulk-uploaders" element={<Uploaders />} />
             <Route path="/employee-loan-profile" element={<LoanListing />} />
             <Route path="/employee-loan-profile/history" element={<HistoryPage />} />
+            <Route path="/expenses" element={<Expenses />} />
           </Route>
 
           {/* Catch-all route */}
